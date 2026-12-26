@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Research Assistant">
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#091426"/><stop offset="1" stop-color="#142941"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffcf76" opacity=".25"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<rect x="800" width="380" height="300" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="57" y="69" font-size="19" font-weight="bold" letter-spacing="3" fill="#ffcf76">05   /   BROWSER TOOLS</text>
+<text x="53" y="166" font-size="64" font-weight="bold" letter-spacing="-2" fill="#f6f9ff">Research Assistant</text>
+<text x="57" y="235" font-size="26" fill="#c3d5e7">Spring AI   /   Gemini   /   Chrome</text>
+</g>
+<g transform="translate(989 150)" fill="none" stroke="#ffcf76"><circle r="125" opacity=".18"/><circle r="105" opacity=".22" stroke-dasharray="2 9"/><path d="M-84 72V-78H27L54-51V-18 M27-78V-51H54 M-58-41H2 M-58-11H-8 M-58 19H-28 M-84 72H-1 M75 50 106 81 M84 20A42 42 0 1 1 0 20A42 42 0 1 1 84 20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
